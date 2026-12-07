@@ -51,6 +51,9 @@ article h3 {
 article ul {
 	margin-top: 0.35rem;
 	margin-bottom: 0;
+	margin-left: 0;
+	padding-left: 1.35rem;
+	list-style-position: outside;
 }
 
 section > h2 {
@@ -150,7 +153,11 @@ section > h2 {
 		page-break-after: avoid;
 	}
 
-	ul {
-		padding-left: 1.1rem;
+	article ul {
+		margin-left: 0 !important;
+		margin-inline-start: 0 !important;
+		padding-left: 1.35rem !important;
+		padding-inline-start: 1.35rem !important;
+		list-style-position: outside !important;
 	}
 }
