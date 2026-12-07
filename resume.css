@@ -134,6 +134,10 @@ section > h2 {
 		margin-bottom: 0.05rem !important;
 	}
 
+	.compact strong {
+		font-weight: 700 !important;
+	}
+
 	article {
 		break-inside: auto;
 		page-break-inside: auto;
